@@ -1,0 +1,55 @@
+import { ShipChassisDefinition, ShipChassisId } from '@/types/game';
+
+export const SHIP_CHASSIS: Record<ShipChassisId, ShipChassisDefinition> = {
+  VANGUARD: {
+    id: 'VANGUARD',
+    name: 'Vanguard',
+    roleTag: 'Balanced Interceptor',
+    summary: 'Balanced delta-wing frame with crisp pulse cadence and twin-rail handling.',
+    speedMult: 1.0,
+    fireRateMult: 1.0,
+    dashCooldownSec: 2.0,
+    basePierce: 1,
+    spreadMode: 'SINGLE',
+    magnetBonusRange: 0,
+    accentColor: '#22E58A',
+    speedLabel: '295 u/s (1.00x)',
+    fireRateLabel: '8.7 /s (1.00x)',
+  },
+  MANTIS: {
+    id: 'MANTIS',
+    name: 'Mantis',
+    roleTag: 'Piercing Striker',
+    summary: 'High-speed forward-swept needle with rapid cadence, +1 pierce, and 1.5s Dash.',
+    speedMult: 1.16,
+    fireRateMult: 1.25,
+    dashCooldownSec: 1.5,
+    basePierce: 2,
+    spreadMode: 'PIERCE',
+    magnetBonusRange: 0,
+    accentColor: '#38BDF8',
+    speedLabel: '342 u/s (1.16x)',
+    fireRateLabel: '10.9 /s (1.25x)',
+  },
+  BASTION: {
+    id: 'BASTION',
+    name: 'Bastion',
+    roleTag: 'Reef-Breaker',
+    summary: 'Heavy twin-prow gunship firing triple scatter volleys with expanded core pull.',
+    speedMult: 0.92,
+    fireRateMult: 0.85,
+    dashCooldownSec: 2.15,
+    basePierce: 1,
+    spreadMode: 'TRIPLE',
+    magnetBonusRange: 75,
+    accentColor: '#F5A623',
+    speedLabel: '271 u/s (0.92x)',
+    fireRateLabel: '7.4 /s × 3',
+  },
+};
+
+export const SHIP_CHASSIS_LIST: readonly ShipChassisDefinition[] = [
+  SHIP_CHASSIS.VANGUARD,
+  SHIP_CHASSIS.MANTIS,
+  SHIP_CHASSIS.BASTION,
+];

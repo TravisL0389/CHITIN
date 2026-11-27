@@ -1,0 +1,8 @@
+{
+  "name": "CHITIN — Vector Arcade Shooter",
+  "description": "A modern, futuristic retro-inspired arcade shooter reimagining classic Centipede with precision vector graphics, synthesized audio, and multi-stage wave tactics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
